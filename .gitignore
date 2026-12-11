@@ -1,0 +1,6 @@
+improved/inputs/
+improved/out/step*/
+*.pdf
+*.csv
+*.parquet
+__pycache__/

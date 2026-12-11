@@ -1,0 +1,29 @@
+choice	options	chosen	why	paper_line
+main output	Figure 3 Panel B (agents, lines of code); Panel A, C to F; Figure 4	Panel B as default; every Figure 3 panel by --treat and --outcome	the authors' main specification in the robustness section; which panel is main is still open for the project lead	1305-1306, 1357-1358, 2179
+date that places a PR's lines in a month	PR created month; PR merged month	created (--lines-date)	lines added are PR metadata; the outcome is code written that month, and pull requests created are counted by creation	366, 2261-2263
+active worker	the JF platform's list of active workers per month; any worker with a commit or PR that month	the JF list (--active table)	the note says engineers active in JF; JF's own rule is not stated	137, 418, 2263
+baseline firm size	log active engineers in January 2023; level; Revelio total workers	log active engineers in January 2023 (--baseline-month)	Table 2 and Table 4 measure size in January 2023, Table 4 in logs; later notes name baseline engineering employment	418, 2816, 2870, 4592
+firm with no active workers in the baseline month	first month with any active worker; drop the firm	first month (--baseline-fallback)	keeps firms whose coverage starts after January 2023; not stated	not stated
+form of the size control	log baseline size interacted with each month; a linear trend	interacted with each month, one month left out	the equation writes theta_m X_fm; later notes say baseline engineering employment interacted with month	1217, 1230, 4592, 4678
+months since coverage began	bins of 6 months to 24 and more; single months; a linear term	bins with edges 6, 12, 18, 24 (--cov-bins)	later notes say binned months since GitHub or Jira coverage began; bin widths not stated; coverage start is an input column (the earlier of GitHub and Jira)	1231-1233, 4592, 4678
+sample restriction 1 (long enough data)	an adopter observed at least once in months -8 to -1 and once in 0 to 12; no rule	pre-and-post (--min-obs)	not quantified in the paper	412
+sample period	January 2021 to August 2026 for both arms; a later start for the agent arm	the full period (--est-start, --est-end)	the paper gives one period and no arm-specific start	304
+adopters only	adopters during the period; add never adopters	adopters only; never adopters by --never-adopters (Figure A7 Panel B)	stated	1233-1235, 1358-1359
+event window and end bins	8 pre and 12 post months (16 for assistants), months beyond in one indicator each side	as stated	stated	1236, 1245-1250, 4585-4586
+baseline mean	adopters' mean over months -8 to -1; month -1 only; all months before adoption	months -8 to -1, firm-months unweighted (--baseline)	not defined for Figure 3; other notes use the eight months before adoption	2179, 4584
+pooled coefficient	one indicator for months 0 to 12 against the pre months of the window, ends separate; mean of the event coefficients	the indicator regression	defined in the calendar figure notes	4583-4586
+clustered standard errors	CR1 counting month effects but not firm effects in K; counting both; no correction	CR1, firm effects nest in the clusters and are not counted	clustering by firm is stated, the small-sample correction is not; this follows the common practice of absorbing estimators	1235
+interval critical value	normal 1.96; t with clusters minus one degrees of freedom	normal	not stated	not stated
+winsorizing	none; 99th percentile	none (--winsorize)	the Figure 3 note states none; the heterogeneity notes winsorize at the 99th percentile	2260-2267, 4676
+regression weights	none; firm size	none	not stated	not stated
+firm-months with no active worker	drop; set outcome to zero	drop	a per-worker outcome needs a denominator	2263
+firm-months with no PR or commit	zero; missing	zero, when the firm has active workers that month	a covered month with no activity has no output	not stated
+months before coverage began	drop; keep as zero	drop	the firm is not observed then; coverage enters as a control	1231-1233
+assistant adoption date	earliest seat first use, Copilot or Cursor, before July 2024; first month of seat purchase	earliest worker first use from the API, before July 2024 (--assistant-cutoff)	the paper has three wordings; the data appendix gives first use and the cutoff	550, 2127, 5287-5289
+agent adoption date	earliest of Claude Code API and GitHub signals A, B, C	as stated (--agent-signals)	stated	551-555, 5279-5390
+Signal B co-author lines of Copilot and Cursor	count as agent signals; leave out as assistant tools	count, as written	the appendix classifies all of Signal B as agent signals	5346
+pattern matching	case-insensitive substring; regular expressions; case-sensitive	case-insensitive substring; a pattern with two parts needs both	the paper says regular expressions and prints literal patterns only, as representative of over 70 tools; the table is code/patterns.tsv and can be extended	5293-5294, 5355
+bot account date	first appearance of the account in the firm; first commit or PR by it	first appearance, an input column	stated	5295
+assistant adoption in the agent arm	no control; control for assistant adoption	no control	the paper reads the agent effect as added to assistants and names no such control	1239-1242
+balanced panel variant	adopters observed in every month -8 to 12, never adopters kept	as stated (--balanced with --never-adopters)	stated	1360-1364
+PR with no lines-added value	zero lines; drop the PR	zero lines, the PR still counts as a PR	a PR with no recorded lines adds none; dropping it would also change the PR count	366

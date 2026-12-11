@@ -1,0 +1,23 @@
+Test on made-up files (seed 353). Only passed or failed is reported.
+passed	plant: the three scripts finish
+passed	plant: agent adoption month equals the planted earliest signal for every firm (API, bot, commit, PR body), decoys ignored
+passed	plant: assistant month equals the planted Copilot seat month; Cursor after the cutoff not counted
+passed	plant: review bot sets the review month
+passed	plant: firms without consent or Jira are out of the panel
+passed	plant: event window runs from -8 to 12 and k = -1 is the omitted month
+passed	plant: the planted effect at k = 12 lies inside the 95 percent interval
+passed	plant: the k = 12 interval excludes zero
+passed	plant: every output carries the made-up mark
+passed	plant: firm and month dummies give the same coefficients as the within version
+passed	plant: and the same clustered standard errors
+passed	plant: the Figure A7 variants, the assistant arm, the commits and PR outcomes and the switches all finish
+passed	plant: lines by merge date and active workers from events finish
+passed	null: the three scripts finish
+passed	null: agent adoption month equals the planted earliest signal for every firm (API, bot, commit, PR body), decoys ignored
+passed	null: assistant month equals the planted Copilot seat month; Cursor after the cutoff not counted
+passed	null: review bot sets the review month
+passed	null: firms without consent or Jira are out of the panel
+passed	null: event window runs from -8 to 12 and k = -1 is the omitted month
+passed	null: zero lies inside the k = 12 interval
+passed	null: pre-period coefficients not jointly rejected at 1 percent
+passed	null: every output carries the made-up mark
